@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本地生成的审核产物
+*.png
+*.jpg
+*.jpeg
+*.webp
+note.json
+out/
+output/
